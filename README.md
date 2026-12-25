@@ -1,4 +1,4 @@
-# FUTURE_UIUX_01Task 1: Butter & Bloom Bakery Website Redesign
+# Task 1: Butter & Bloom Bakery Website Redesign
 
 A website design for a local bakery, made to get more cake orders.
 
